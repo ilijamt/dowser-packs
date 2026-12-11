@@ -1,0 +1,502 @@
+{
+  "vars": [],
+  "entries": [
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.Hittable[PlayerInfo].currentHealth",
+      "offsets": [],
+      "type": "fixed",
+      "length": 8,
+      "label": "HP",
+      "group": "Player"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.Hittable[PlayerInfo].maxHealth",
+      "offsets": [],
+      "type": "fixed",
+      "length": 8,
+      "label": "Max HP",
+      "group": "Player"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.HealFlasksInfo[PlayerInfo].consumableAmount",
+      "offsets": [],
+      "type": "uint8",
+      "length": 1,
+      "label": "Heal flasks",
+      "group": "Player"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.PlayerInfo[PlayerInfo].killstreak",
+      "offsets": [],
+      "type": "uint8",
+      "length": 1,
+      "label": "Kill Streak",
+      "group": "Player"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.PlayerRunStats[PlayerInfo].highestKillstreak",
+      "offsets": [],
+      "type": "int32",
+      "length": 4,
+      "label": "Best kill streak (run)",
+      "group": "Player"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.PlayerInfo[PlayerInfo].runCurrency",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Shells",
+      "group": "Player"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[Cog]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Cogs",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[Autumn]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Dried Grass",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[AutumnBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Tribomber Eye",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[Factory]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Steam Capsule",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[Mushroom]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Glowing Spores",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[MushroomBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Infected Tribomber Leg",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[FactoryBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Headbanger Ventricore",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[RatVillage]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Cheese Rind",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[RatVillageBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Pirate Captain's Treasure",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[Incubator]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Stem Cell Tube",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[Summer]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Intact Bone",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[Secret]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Ancient Tablet Fragment",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[SummerBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Broken Banger Lantern",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[RatVillageHeadBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Fugitive Core",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[WildJawSecretUnderground]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Albino Crocobrute Variant Jaw",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[WildCavernSecretUnderground]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Albino Burrower Variant Claw",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[PirateSword]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Marmonoa Belt",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[IncubatorNavelessRogueBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Fraternal Lightning",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[WildGolemWhipSecretUnderground]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Albino Dominator Variant Whip",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[GolemChicken]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Golliform Jar",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[MushroomWarriorNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Amanita Swordsman Hat",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[MushroomAlpha]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Fungal Variant Leg",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[WorkerNailgunNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian OMI-nail Nail Gun",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[PirateGoblin]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Pick-Squeak Pick",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[AutumnAlpha]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Golemic Variant Eye",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[PirateShieldNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Beaverage Shield",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[IncubatorNavelessPyroBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Fraternal Flame",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[IncubatorNavelessWarriorBoss]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Fraternal Stone",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[SentinelTallNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Obliterator Halo",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[AmassmoussNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Amassmoss Cannon",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[BomberNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Bomber Body",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[AntRangedNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Myrmetal Worker Claw",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[FactoryAlpha]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Mechanical Variant Cable",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[GyroNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Gy-RHÔ Propeller",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[SummerAlpha]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Prehistoric Variant Vertebra",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[WildToothBeastSecretUnderground]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Albino Brachioral Variant Spine",
+      "group": "Ark"
+    },
+    {
+      "base": "QuantumRunner::_activeRunners[0].Game.Frames.Verified._playersMeta[0].currencies[WildCavernNG]",
+      "offsets": [],
+      "type": "uint32",
+      "length": 4,
+      "label": "Obsidian Burrower Chitin",
+      "group": "Ark"
+    },
+    {
+      "base": "MapUI::DEBUG_NO_FOG_OF_WAR",
+      "offsets": [],
+      "type": "uint8",
+      "length": 1,
+      "label": "Map without fog (1 = on)",
+      "group": "Map"
+    },
+    {
+      "base": "MapUI::s_ForceRedrawFogOfWar",
+      "offsets": [],
+      "type": "uint8",
+      "length": 1,
+      "label": "Map redraw fog (1 = once)",
+      "group": "Map"
+    }
+  ],
+  "presets": [
+    {
+      "name": "loadout",
+      "edits": [
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[1].data.Id.Value",
+          "value": "1640128816060786010"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[1].linkedAsset.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[1].isAffix.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[1].rarity",
+          "value": "3"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[4].data.Id.Value",
+          "value": "4007865610111020225"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[4].linkedAsset.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[4].isAffix.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[4].rarity",
+          "value": "3"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[5].data.Id.Value",
+          "value": "4172839670057209115"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[5].linkedAsset.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[5].isAffix.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].boons[5].rarity",
+          "value": "3"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].backpack[0].data.Id.Value",
+          "value": "1246549050860582451"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].backpack[0].linkedAsset.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].backpack[0].isAffix.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.BoonUser[PlayerInfo].backpack[0].rarity",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "name": "convert pickup",
+      "edits": [
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].assetGuid.Value",
+          "value": "{item}"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.data.Id.Value",
+          "value": "{item}"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.rarity",
+          "value": "{rarity}"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.gearPower",
+          "value": "{level}"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.valueOverride",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.inputIndex",
+          "value": "-1"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[0].Id.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[1].Id.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[2].Id.Value",
+          "value": "0"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[3].Id.Value",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "name": "pickup affixes",
+      "edits": [
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[0].Id.Value",
+          "value": "{a1}"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[1].Id.Value",
+          "value": "{a2}"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[2].Id.Value",
+          "value": "{a3}"
+        },
+        {
+          "path": "QuantumRunner::_activeRunners[0].Game.Frames.Verified.AssetPickup[{pickup}].droppedBoon.affixes[3].Id.Value",
+          "value": "{a4}"
+        }
+      ]
+    }
+  ]
+}
