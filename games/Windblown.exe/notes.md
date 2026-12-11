@@ -47,5 +47,7 @@ asks for their inputs.
 - "convert pickup": `item` is the gift's asset id (the asset picker is offered, or copy
   it from the Unity assets card), `rarity` and `level` are numbers as a gift's `rarity`
   and `gearPower` fields show them in the browser. It clears the affixes.
-- "pickup affixes": `a1` to `a4`, affix asset ids, 0 for none.
+- "pickup affixes": `a1` to `a4`, the affixes as gift asset ids (an affix is a gift
+  asset, `AssetRefBoonData`), 0 for none.
 Run with "Every copy" on (the default), or the next frame puts the old pickup back.
+
